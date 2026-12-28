@@ -189,3 +189,9 @@ Defaults match the single-student laptop path. Change them only in `.env`.
 | [model-Thevindu/README.md](model-Thevindu/README.md) | Dataset lineage, training log, honesty board |
 | [testing/README.md](testing/README.md) | How to run unit, integration, and UAT tests |
 | [IMPROVEMENTS.md](IMPROVEMENTS.md) | What each classroom flag does |
+
+## License
+
+- **Code:** MIT License ([LICENSE](LICENSE)).
+- **Generated pairs and evaluation data:** CC BY 4.0 ([LICENSE-DATA.md](LICENSE-DATA.md) lists exactly which files are covered).
+- **Not covered:** statute excerpts quoted inside the data keep their original status (official Sri Lankan legislation has no copyright under section 8(b) of the Intellectual Property Act, No. 36 of 2003; text from secondary transcriptions may be subject to those sites' terms of use). The evaluation textbook is CC BY-NC-SA 4.0 and is downloaded, not redistributed. Papers, notes and screenshots are all rights reserved. Model weights keep their own licences.
